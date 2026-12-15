@@ -1,0 +1,719 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900' width='1600' height='900' font-family='Lato, Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='white'/>
+<rect x='4' y='4' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='160.0,127.9 160.0,83.8 79.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,127.9 79.5,203.2 160.0,163.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,127.9 160.0,163.0 240.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,127.9 240.5,203.2 160.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,83.8 79.5,203.2 32.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,203.2 32.8,91.6 22.4,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,203.2 22.4,224.0 160.0,268.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,203.2 160.0,268.1 240.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,203.2 160.0,268.1 297.6,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,203.2 297.6,224.0 287.2,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,203.2 287.2,91.6 160.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,83.8 287.2,91.6 160.0,31.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,83.8 160.0,31.9 32.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,203.2 160.0,163.0 160.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,163.0 240.5,203.2 160.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,203.2 79.5,203.2 160.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,127.9 160.0,83.8 79.5,203.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,127.9 160.0,83.8 79.5,203.2' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='160.0' y1='127.9' x2='160.0' y2='83.8' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='133.2' y='141.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='160.0' cy='127.9' r='8' fill='#000'/><text x='160.0' y='131.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='160.0' cy='83.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='87.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='79.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='79.5' y='206.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='160.0' cy='163.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='166.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='240.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='240.5' y='206.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='287.2' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='287.2' y='95.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='297.6' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='297.6' y='227.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='160.0' cy='268.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='271.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='22.4' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='22.4' y='227.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='32.8' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='32.8' y='95.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='160.0' cy='31.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='35.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='160.0' cy='186.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='189.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='324' y='4' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='480.0,127.9 480.0,83.8 399.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,127.9 399.5,203.2 480.0,163.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,127.9 480.0,163.0 560.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,127.9 560.5,203.2 480.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,83.8 399.5,203.2 352.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,203.2 352.8,91.6 342.4,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,203.2 342.4,224.0 480.0,268.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,203.2 480.0,268.1 560.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,203.2 480.0,268.1 617.6,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,203.2 617.6,224.0 607.2,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,203.2 607.2,91.6 480.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,83.8 607.2,91.6 480.0,31.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,83.8 480.0,31.9 352.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,203.2 480.0,163.0 480.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,163.0 560.5,203.2 480.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,203.2 399.5,203.2 480.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,127.9 480.0,83.8 399.5,203.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,127.9 399.5,203.2 480.0,163.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,127.9 399.5,203.2 480.0,163.0' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='480.0' y1='127.9' x2='480.0' y2='83.8' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='453.2' y='141.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='453.2' y='167.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='480.0' cy='127.9' r='8' fill='#000'/><text x='480.0' y='131.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='480.0' cy='83.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='87.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='399.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='399.5' y='206.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='480.0' cy='163.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='166.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='560.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='560.5' y='206.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='607.2' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='607.2' y='95.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='617.6' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='617.6' y='227.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='480.0' cy='268.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='271.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='342.4' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='342.4' y='227.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='352.8' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='352.8' y='95.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='480.0' cy='31.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='35.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='480.0' cy='186.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='189.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='644' y='4' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='800.0,127.9 800.0,83.8 719.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,127.9 719.5,203.2 800.0,163.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,127.9 800.0,163.0 880.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,127.9 880.5,203.2 800.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,83.8 719.5,203.2 672.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,203.2 672.8,91.6 662.4,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,203.2 662.4,224.0 800.0,268.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,203.2 800.0,268.1 880.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,203.2 800.0,268.1 937.6,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,203.2 937.6,224.0 927.2,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,203.2 927.2,91.6 800.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,83.8 927.2,91.6 800.0,31.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,83.8 800.0,31.9 672.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,203.2 800.0,163.0 800.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,163.0 880.5,203.2 800.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,203.2 719.5,203.2 800.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,127.9 800.0,83.8 719.5,203.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,127.9 719.5,203.2 800.0,163.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,127.9 800.0,163.0 880.5,203.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,127.9 800.0,163.0 880.5,203.2' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='800.0' y1='127.9' x2='800.0' y2='83.8' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='773.2' y='141.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='773.2' y='167.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='826.8' y='167.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='800.0' cy='127.9' r='8' fill='#000'/><text x='800.0' y='131.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='800.0' cy='83.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='87.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='719.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='719.5' y='206.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='800.0' cy='163.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='166.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='880.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='880.5' y='206.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='927.2' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='927.2' y='95.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='937.6' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='937.6' y='227.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='800.0' cy='268.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='271.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='662.4' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='662.4' y='227.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='672.8' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='672.8' y='95.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='800.0' cy='31.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='35.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='800.0' cy='186.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='189.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='964' y='4' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='1120.0,127.9 1120.0,83.8 1039.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,127.9 1039.5,203.2 1120.0,163.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,127.9 1120.0,163.0 1200.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,127.9 1200.5,203.2 1120.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,83.8 1039.5,203.2 992.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,203.2 992.8,91.6 982.4,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,203.2 982.4,224.0 1120.0,268.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,203.2 1120.0,268.1 1200.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,203.2 1120.0,268.1 1257.6,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,203.2 1257.6,224.0 1247.2,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,203.2 1247.2,91.6 1120.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,83.8 1247.2,91.6 1120.0,31.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,83.8 1120.0,31.9 992.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,203.2 1120.0,163.0 1120.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,163.0 1200.5,203.2 1120.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,203.2 1039.5,203.2 1120.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,127.9 1120.0,83.8 1039.5,203.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,127.9 1039.5,203.2 1120.0,163.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,127.9 1120.0,163.0 1200.5,203.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,127.9 1200.5,203.2 1120.0,83.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,127.9 1200.5,203.2 1120.0,83.8' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='1120.0' y1='127.9' x2='1120.0' y2='83.8' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='1093.2' y='141.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1093.2' y='167.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1146.8' y='167.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1146.8' y='141.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='1120.0' cy='127.9' r='8' fill='#000'/><text x='1120.0' y='131.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='1120.0' cy='83.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='87.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='1039.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1039.5' y='206.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='1120.0' cy='163.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='166.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='1200.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1200.5' y='206.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='1247.2' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1247.2' y='95.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='1257.6' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1257.6' y='227.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='1120.0' cy='268.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='271.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='982.4' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='982.4' y='227.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='992.8' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='992.8' y='95.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='1120.0' cy='31.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='35.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='1120.0' cy='186.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='189.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='1284' y='4' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='1440.0,127.9 1440.0,83.8 1359.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,127.9 1359.5,203.2 1440.0,163.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,127.9 1440.0,163.0 1520.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,127.9 1520.5,203.2 1440.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,83.8 1359.5,203.2 1312.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,203.2 1312.8,91.6 1302.4,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,203.2 1302.4,224.0 1440.0,268.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,203.2 1440.0,268.1 1520.5,203.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,203.2 1440.0,268.1 1577.6,224.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,203.2 1577.6,224.0 1567.2,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,203.2 1567.2,91.6 1440.0,83.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,83.8 1567.2,91.6 1440.0,31.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,83.8 1440.0,31.9 1312.8,91.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,203.2 1440.0,163.0 1440.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,163.0 1520.5,203.2 1440.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,203.2 1359.5,203.2 1440.0,186.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,127.9 1440.0,83.8 1359.5,203.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,127.9 1359.5,203.2 1440.0,163.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,127.9 1440.0,163.0 1520.5,203.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,127.9 1520.5,203.2 1440.0,83.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,83.8 1359.5,203.2 1312.8,91.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,83.8 1359.5,203.2 1312.8,91.6' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='1359.5' y1='203.2' x2='1520.5' y2='203.2' stroke='#000' stroke-width='2.2'/>
+<line x1='1440.0' y1='83.8' x2='1312.8' y2='91.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='1413.2' y='141.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1413.2' y='167.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1466.8' y='167.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1466.8' y='141.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1370.8' y='129.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<circle cx='1440.0' cy='127.9' r='8' fill='#000'/><text x='1440.0' y='131.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='1440.0' cy='83.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='87.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='1359.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1359.5' y='206.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='1440.0' cy='163.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='166.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='1520.5' cy='203.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1520.5' y='206.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='1567.2' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1567.2' y='95.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='1577.6' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1577.6' y='227.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='1440.0' cy='268.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='271.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='1302.4' cy='224.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1302.4' y='227.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='1312.8' cy='91.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1312.8' y='95.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='1440.0' cy='31.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='35.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='1440.0' cy='186.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='189.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='4' y='304' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='160.0,427.9 160.0,383.8 79.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,427.9 79.5,503.2 160.0,463.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,427.9 160.0,463.0 240.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,427.9 240.5,503.2 160.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,383.8 79.5,503.2 32.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,503.2 32.8,391.6 22.4,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,503.2 22.4,524.0 160.0,568.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,503.2 160.0,568.1 240.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,503.2 160.0,568.1 297.6,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,503.2 297.6,524.0 287.2,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,503.2 287.2,391.6 160.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,383.8 287.2,391.6 160.0,331.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,383.8 160.0,331.9 32.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,503.2 160.0,463.0 160.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,463.0 240.5,503.2 160.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,503.2 79.5,503.2 160.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,427.9 160.0,383.8 79.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,427.9 79.5,503.2 160.0,463.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,427.9 160.0,463.0 240.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,427.9 240.5,503.2 160.0,383.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,383.8 79.5,503.2 32.8,391.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='79.5,503.2 32.8,391.6 22.4,524.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='79.5,503.2 32.8,391.6 22.4,524.0' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='79.5' y1='503.2' x2='240.5' y2='503.2' stroke='#000' stroke-width='2.2'/>
+<line x1='160.0' y1='383.8' x2='32.8' y2='391.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='133.2' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='133.2' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='186.8' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='186.8' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='90.8' y='429.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='44.9' y='475.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='160.0' cy='427.9' r='8' fill='#000'/><text x='160.0' y='431.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='160.0' cy='383.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='387.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='79.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='79.5' y='506.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='160.0' cy='463.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='466.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='240.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='240.5' y='506.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='287.2' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='287.2' y='395.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='297.6' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='297.6' y='527.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='160.0' cy='568.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='571.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='22.4' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='22.4' y='527.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='32.8' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='32.8' y='395.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='160.0' cy='331.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='335.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='160.0' cy='486.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='489.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='324' y='304' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='480.0,427.9 480.0,383.8 399.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,427.9 399.5,503.2 480.0,463.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,427.9 480.0,463.0 560.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,427.9 560.5,503.2 480.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,383.8 399.5,503.2 352.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,503.2 352.8,391.6 342.4,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,503.2 342.4,524.0 480.0,568.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,503.2 480.0,568.1 560.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,503.2 480.0,568.1 617.6,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,503.2 617.6,524.0 607.2,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,503.2 607.2,391.6 480.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,383.8 607.2,391.6 480.0,331.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,383.8 480.0,331.9 352.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,503.2 480.0,463.0 480.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,463.0 560.5,503.2 480.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,503.2 399.5,503.2 480.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,427.9 480.0,383.8 399.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,427.9 399.5,503.2 480.0,463.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,427.9 480.0,463.0 560.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,427.9 560.5,503.2 480.0,383.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,383.8 399.5,503.2 352.8,391.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='399.5,503.2 352.8,391.6 342.4,524.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='399.5,503.2 342.4,524.0 480.0,568.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='399.5,503.2 342.4,524.0 480.0,568.1' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='399.5' y1='503.2' x2='560.5' y2='503.2' stroke='#000' stroke-width='2.2'/>
+<line x1='480.0' y1='383.8' x2='352.8' y2='391.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='453.2' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='453.2' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='506.8' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='506.8' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='410.8' y='429.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='364.9' y='475.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='407.3' y='534.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='480.0' cy='427.9' r='8' fill='#000'/><text x='480.0' y='431.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='480.0' cy='383.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='387.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='399.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='399.5' y='506.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='480.0' cy='463.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='466.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='560.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='560.5' y='506.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='607.2' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='607.2' y='395.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='617.6' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='617.6' y='527.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='480.0' cy='568.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='571.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='342.4' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='342.4' y='527.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='352.8' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='352.8' y='395.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='480.0' cy='331.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='335.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='480.0' cy='486.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='489.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='644' y='304' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='800.0,427.9 800.0,383.8 719.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,427.9 719.5,503.2 800.0,463.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,427.9 800.0,463.0 880.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,427.9 880.5,503.2 800.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,383.8 719.5,503.2 672.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,503.2 672.8,391.6 662.4,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,503.2 662.4,524.0 800.0,568.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,503.2 800.0,568.1 880.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,503.2 800.0,568.1 937.6,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,503.2 937.6,524.0 927.2,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,503.2 927.2,391.6 800.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,383.8 927.2,391.6 800.0,331.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,383.8 800.0,331.9 672.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,503.2 800.0,463.0 800.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,463.0 880.5,503.2 800.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,503.2 719.5,503.2 800.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,427.9 800.0,383.8 719.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,427.9 719.5,503.2 800.0,463.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,427.9 800.0,463.0 880.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,427.9 880.5,503.2 800.0,383.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,383.8 719.5,503.2 672.8,391.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='719.5,503.2 672.8,391.6 662.4,524.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='719.5,503.2 662.4,524.0 800.0,568.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='719.5,503.2 800.0,568.1 880.5,503.2' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='719.5,503.2 800.0,568.1 880.5,503.2' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='719.5' y1='503.2' x2='880.5' y2='503.2' stroke='#000' stroke-width='2.2'/>
+<line x1='800.0' y1='383.8' x2='672.8' y2='391.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='773.2' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='773.2' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='826.8' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='826.8' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='730.8' y='429.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='684.9' y='475.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='727.3' y='534.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='800.0' y='527.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<circle cx='800.0' cy='427.9' r='8' fill='#000'/><text x='800.0' y='431.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='800.0' cy='383.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='387.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='719.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='719.5' y='506.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='800.0' cy='463.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='466.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='880.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='880.5' y='506.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='927.2' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='927.2' y='395.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='937.6' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='937.6' y='527.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='800.0' cy='568.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='571.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='662.4' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='662.4' y='527.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='672.8' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='672.8' y='395.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='800.0' cy='331.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='335.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='800.0' cy='486.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='489.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='964' y='304' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='1120.0,427.9 1120.0,383.8 1039.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,427.9 1039.5,503.2 1120.0,463.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,427.9 1120.0,463.0 1200.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,427.9 1200.5,503.2 1120.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,383.8 1039.5,503.2 992.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,503.2 992.8,391.6 982.4,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,503.2 982.4,524.0 1120.0,568.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,503.2 1120.0,568.1 1200.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,503.2 1120.0,568.1 1257.6,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,503.2 1257.6,524.0 1247.2,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,503.2 1247.2,391.6 1120.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,383.8 1247.2,391.6 1120.0,331.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,383.8 1120.0,331.9 992.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,503.2 1120.0,463.0 1120.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,463.0 1200.5,503.2 1120.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,503.2 1039.5,503.2 1120.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,427.9 1120.0,383.8 1039.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,427.9 1039.5,503.2 1120.0,463.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,427.9 1120.0,463.0 1200.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,427.9 1200.5,503.2 1120.0,383.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,383.8 1039.5,503.2 992.8,391.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1039.5,503.2 992.8,391.6 982.4,524.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1039.5,503.2 982.4,524.0 1120.0,568.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1039.5,503.2 1120.0,568.1 1200.5,503.2' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1200.5,503.2 1120.0,568.1 1257.6,524.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1200.5,503.2 1120.0,568.1 1257.6,524.0' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='1039.5' y1='503.2' x2='1200.5' y2='503.2' stroke='#000' stroke-width='2.2'/>
+<line x1='1120.0' y1='383.8' x2='992.8' y2='391.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='1093.2' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1093.2' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1146.8' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1146.8' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1050.8' y='429.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1004.9' y='475.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1047.3' y='534.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1120.0' y='527.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1192.7' y='534.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='1120.0' cy='427.9' r='8' fill='#000'/><text x='1120.0' y='431.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='1120.0' cy='383.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='387.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='1039.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1039.5' y='506.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='1120.0' cy='463.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='466.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='1200.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1200.5' y='506.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='1247.2' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1247.2' y='395.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='1257.6' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1257.6' y='527.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='1120.0' cy='568.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='571.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='982.4' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='982.4' y='527.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='992.8' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='992.8' y='395.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='1120.0' cy='331.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='335.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='1120.0' cy='486.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='489.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='1284' y='304' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='1440.0,427.9 1440.0,383.8 1359.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,427.9 1359.5,503.2 1440.0,463.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,427.9 1440.0,463.0 1520.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,427.9 1520.5,503.2 1440.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,383.8 1359.5,503.2 1312.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,503.2 1312.8,391.6 1302.4,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,503.2 1302.4,524.0 1440.0,568.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,503.2 1440.0,568.1 1520.5,503.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,503.2 1440.0,568.1 1577.6,524.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,503.2 1577.6,524.0 1567.2,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,503.2 1567.2,391.6 1440.0,383.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,383.8 1567.2,391.6 1440.0,331.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,383.8 1440.0,331.9 1312.8,391.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,503.2 1440.0,463.0 1440.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,463.0 1520.5,503.2 1440.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,503.2 1359.5,503.2 1440.0,486.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,427.9 1440.0,383.8 1359.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,427.9 1359.5,503.2 1440.0,463.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,427.9 1440.0,463.0 1520.5,503.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,427.9 1520.5,503.2 1440.0,383.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,383.8 1359.5,503.2 1312.8,391.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1359.5,503.2 1312.8,391.6 1302.4,524.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1359.5,503.2 1302.4,524.0 1440.0,568.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1359.5,503.2 1440.0,568.1 1520.5,503.2' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1520.5,503.2 1440.0,568.1 1577.6,524.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1520.5,503.2 1577.6,524.0 1567.2,391.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1520.5,503.2 1577.6,524.0 1567.2,391.6' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='1359.5' y1='503.2' x2='1520.5' y2='503.2' stroke='#000' stroke-width='2.2'/>
+<line x1='1440.0' y1='383.8' x2='1312.8' y2='391.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='1413.2' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1413.2' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1466.8' y='467.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1466.8' y='441.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1370.8' y='429.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1324.9' y='475.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1367.3' y='534.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1440.0' y='527.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1512.7' y='534.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1555.1' y='475.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='1440.0' cy='427.9' r='8' fill='#000'/><text x='1440.0' y='431.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='1440.0' cy='383.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='387.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='1359.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1359.5' y='506.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='1440.0' cy='463.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='466.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='1520.5' cy='503.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1520.5' y='506.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='1567.2' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1567.2' y='395.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='1577.6' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1577.6' y='527.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='1440.0' cy='568.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='571.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='1302.4' cy='524.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1302.4' y='527.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='1312.8' cy='391.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1312.8' y='395.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='1440.0' cy='331.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='335.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='1440.0' cy='486.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='489.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='4' y='604' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='160.0,727.9 160.0,683.8 79.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,727.9 79.5,803.2 160.0,763.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,727.9 160.0,763.0 240.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,727.9 240.5,803.2 160.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,683.8 79.5,803.2 32.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,803.2 32.8,691.6 22.4,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,803.2 22.4,824.0 160.0,868.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,803.2 160.0,868.1 240.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,803.2 160.0,868.1 297.6,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,803.2 297.6,824.0 287.2,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,803.2 287.2,691.6 160.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,683.8 287.2,691.6 160.0,631.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,683.8 160.0,631.9 32.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='79.5,803.2 160.0,763.0 160.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,763.0 240.5,803.2 160.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='240.5,803.2 79.5,803.2 160.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='160.0,727.9 160.0,683.8 79.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,727.9 79.5,803.2 160.0,763.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,727.9 160.0,763.0 240.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,727.9 240.5,803.2 160.0,683.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='160.0,683.8 79.5,803.2 32.8,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='79.5,803.2 32.8,691.6 22.4,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='79.5,803.2 22.4,824.0 160.0,868.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='79.5,803.2 160.0,868.1 240.5,803.2' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='240.5,803.2 160.0,868.1 297.6,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='240.5,803.2 297.6,824.0 287.2,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='240.5,803.2 287.2,691.6 160.0,683.8' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='240.5,803.2 287.2,691.6 160.0,683.8' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='79.5' y1='803.2' x2='240.5' y2='803.2' stroke='#000' stroke-width='2.2'/>
+<line x1='160.0' y1='683.8' x2='32.8' y2='691.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='133.2' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='133.2' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='186.8' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='186.8' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='90.8' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='44.9' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='87.3' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='160.0' y='827.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='232.7' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='275.1' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='229.2' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<circle cx='160.0' cy='727.9' r='8' fill='#000'/><text x='160.0' y='731.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='160.0' cy='683.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='687.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='79.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='79.5' y='806.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='160.0' cy='763.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='766.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='240.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='240.5' y='806.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='287.2' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='287.2' y='695.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='297.6' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='297.6' y='827.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='160.0' cy='868.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='871.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='22.4' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='22.4' y='827.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='32.8' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='32.8' y='695.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='160.0' cy='631.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='635.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='160.0' cy='786.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='160.0' y='789.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='324' y='604' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='480.0,727.9 480.0,683.8 399.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,727.9 399.5,803.2 480.0,763.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,727.9 480.0,763.0 560.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,727.9 560.5,803.2 480.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,683.8 399.5,803.2 352.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,803.2 352.8,691.6 342.4,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,803.2 342.4,824.0 480.0,868.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,803.2 480.0,868.1 560.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,803.2 480.0,868.1 617.6,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,803.2 617.6,824.0 607.2,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,803.2 607.2,691.6 480.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,683.8 607.2,691.6 480.0,631.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,683.8 480.0,631.9 352.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='399.5,803.2 480.0,763.0 480.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,763.0 560.5,803.2 480.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='560.5,803.2 399.5,803.2 480.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='480.0,727.9 480.0,683.8 399.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,727.9 399.5,803.2 480.0,763.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,727.9 480.0,763.0 560.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,727.9 560.5,803.2 480.0,683.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,683.8 399.5,803.2 352.8,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='399.5,803.2 352.8,691.6 342.4,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='399.5,803.2 342.4,824.0 480.0,868.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='399.5,803.2 480.0,868.1 560.5,803.2' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='560.5,803.2 480.0,868.1 617.6,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='560.5,803.2 617.6,824.0 607.2,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='560.5,803.2 607.2,691.6 480.0,683.8' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,683.8 607.2,691.6 480.0,631.9' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='480.0,683.8 607.2,691.6 480.0,631.9' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='399.5' y1='803.2' x2='560.5' y2='803.2' stroke='#000' stroke-width='2.2'/>
+<line x1='480.0' y1='683.8' x2='352.8' y2='691.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='453.2' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='453.2' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='506.8' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='506.8' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='410.8' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='364.9' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='407.3' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='480.0' y='827.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='552.7' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='595.1' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='549.2' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='522.4' y='672.1' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='480.0' cy='727.9' r='8' fill='#000'/><text x='480.0' y='731.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='480.0' cy='683.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='687.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='399.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='399.5' y='806.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='480.0' cy='763.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='766.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='560.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='560.5' y='806.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='607.2' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='607.2' y='695.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='617.6' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='617.6' y='827.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='480.0' cy='868.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='871.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='342.4' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='342.4' y='827.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='352.8' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='352.8' y='695.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='480.0' cy='631.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='635.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='480.0' cy='786.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='480.0' y='789.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='644' y='604' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='800.0,727.9 800.0,683.8 719.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,727.9 719.5,803.2 800.0,763.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,727.9 800.0,763.0 880.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,727.9 880.5,803.2 800.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,683.8 719.5,803.2 672.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,803.2 672.8,691.6 662.4,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,803.2 662.4,824.0 800.0,868.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,803.2 800.0,868.1 880.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,803.2 800.0,868.1 937.6,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,803.2 937.6,824.0 927.2,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,803.2 927.2,691.6 800.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,683.8 927.2,691.6 800.0,631.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,683.8 800.0,631.9 672.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='719.5,803.2 800.0,763.0 800.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,763.0 880.5,803.2 800.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='880.5,803.2 719.5,803.2 800.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='800.0,727.9 800.0,683.8 719.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,727.9 719.5,803.2 800.0,763.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,727.9 800.0,763.0 880.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,727.9 880.5,803.2 800.0,683.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,683.8 719.5,803.2 672.8,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='719.5,803.2 672.8,691.6 662.4,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='719.5,803.2 662.4,824.0 800.0,868.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='719.5,803.2 800.0,868.1 880.5,803.2' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='880.5,803.2 800.0,868.1 937.6,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='880.5,803.2 937.6,824.0 927.2,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='880.5,803.2 927.2,691.6 800.0,683.8' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,683.8 927.2,691.6 800.0,631.9' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,683.8 800.0,631.9 672.8,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='800.0,683.8 800.0,631.9 672.8,691.6' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='719.5' y1='803.2' x2='880.5' y2='803.2' stroke='#000' stroke-width='2.2'/>
+<line x1='800.0' y1='683.8' x2='672.8' y2='691.6' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='773.2' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='773.2' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='826.8' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='826.8' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='730.8' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='684.9' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='727.3' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='800.0' y='827.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='872.7' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='915.1' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='869.2' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='842.4' y='672.1' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='757.6' y='672.1' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<circle cx='800.0' cy='727.9' r='8' fill='#000'/><text x='800.0' y='731.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='800.0' cy='683.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='687.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='719.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='719.5' y='806.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='800.0' cy='763.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='766.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='880.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='880.5' y='806.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='927.2' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='927.2' y='695.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='937.6' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='937.6' y='827.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='800.0' cy='868.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='871.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='662.4' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='662.4' y='827.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='672.8' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='672.8' y='695.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='800.0' cy='631.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='635.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='800.0' cy='786.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='800.0' y='789.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='964' y='604' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='1120.0,727.9 1120.0,683.8 1039.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,727.9 1039.5,803.2 1120.0,763.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,727.9 1120.0,763.0 1200.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,727.9 1200.5,803.2 1120.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,683.8 1039.5,803.2 992.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 992.8,691.6 982.4,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 982.4,824.0 1120.0,868.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 1120.0,868.1 1200.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,803.2 1120.0,868.1 1257.6,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,803.2 1257.6,824.0 1247.2,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,803.2 1247.2,691.6 1120.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,683.8 1247.2,691.6 1120.0,631.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,683.8 1120.0,631.9 992.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 1120.0,763.0 1120.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,763.0 1200.5,803.2 1120.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1200.5,803.2 1039.5,803.2 1120.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1120.0,727.9 1120.0,683.8 1039.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,727.9 1039.5,803.2 1120.0,763.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,727.9 1120.0,763.0 1200.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,727.9 1200.5,803.2 1120.0,683.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,683.8 1039.5,803.2 992.8,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 992.8,691.6 982.4,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 982.4,824.0 1120.0,868.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 1120.0,868.1 1200.5,803.2' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1200.5,803.2 1120.0,868.1 1257.6,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1200.5,803.2 1257.6,824.0 1247.2,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1200.5,803.2 1247.2,691.6 1120.0,683.8' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,683.8 1247.2,691.6 1120.0,631.9' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1120.0,683.8 1120.0,631.9 992.8,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 1120.0,763.0 1120.0,786.3' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1039.5,803.2 1120.0,763.0 1120.0,786.3' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='1039.5' y1='803.2' x2='1200.5' y2='803.2' stroke='#000' stroke-width='2.2'/>
+<line x1='1039.5' y1='803.2' x2='1120.0' y2='786.3' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='1093.2' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1093.2' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1146.8' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1146.8' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1050.8' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1004.9' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1047.3' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1120.0' y='827.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1192.7' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1235.1' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1189.2' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1162.4' y='672.1' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1077.6' y='672.1' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1093.2' y='787.2' font-size='9' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<circle cx='1120.0' cy='727.9' r='8' fill='#000'/><text x='1120.0' y='731.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='1120.0' cy='683.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='687.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='1039.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1039.5' y='806.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='1120.0' cy='763.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='766.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='1200.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1200.5' y='806.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='1247.2' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1247.2' y='695.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='1257.6' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1257.6' y='827.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='1120.0' cy='868.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='871.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='982.4' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='982.4' y='827.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='992.8' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='992.8' y='695.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='1120.0' cy='631.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='635.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='1120.0' cy='786.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1120.0' y='789.8' font-size='10' text-anchor='middle'>k</text>
+<rect x='1284' y='604' width='312' height='292' fill='none' stroke='#bbb' stroke-width='0.8' rx='6'/>
+<polygon points='1440.0,727.9 1440.0,683.8 1359.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,727.9 1359.5,803.2 1440.0,763.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,727.9 1440.0,763.0 1520.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,727.9 1520.5,803.2 1440.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,683.8 1359.5,803.2 1312.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,803.2 1312.8,691.6 1302.4,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,803.2 1302.4,824.0 1440.0,868.1' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,803.2 1440.0,868.1 1520.5,803.2' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,803.2 1440.0,868.1 1577.6,824.0' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,803.2 1577.6,824.0 1567.2,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,803.2 1567.2,691.6 1440.0,683.8' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,683.8 1567.2,691.6 1440.0,631.9' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,683.8 1440.0,631.9 1312.8,691.6' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1359.5,803.2 1440.0,763.0 1440.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,763.0 1520.5,803.2 1440.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1520.5,803.2 1359.5,803.2 1440.0,786.3' fill='#fff' stroke='#999' stroke-width='0.8' stroke-linejoin='round'/>
+<polygon points='1440.0,727.9 1440.0,683.8 1359.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,727.9 1359.5,803.2 1440.0,763.0' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,727.9 1440.0,763.0 1520.5,803.2' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,727.9 1520.5,803.2 1440.0,683.8' fill='#c4c4c4' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,683.8 1359.5,803.2 1312.8,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1359.5,803.2 1312.8,691.6 1302.4,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1359.5,803.2 1302.4,824.0 1440.0,868.1' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1359.5,803.2 1440.0,868.1 1520.5,803.2' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1520.5,803.2 1440.0,868.1 1577.6,824.0' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1520.5,803.2 1577.6,824.0 1567.2,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1520.5,803.2 1567.2,691.6 1440.0,683.8' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,683.8 1567.2,691.6 1440.0,631.9' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,683.8 1440.0,631.9 1312.8,691.6' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1359.5,803.2 1440.0,763.0 1440.0,786.3' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,763.0 1520.5,803.2 1440.0,786.3' fill='#ececec' stroke='#222' stroke-width='0.9' stroke-linejoin='round'/>
+<polygon points='1440.0,763.0 1520.5,803.2 1440.0,786.3' fill='none' stroke='#000' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='1359.5' y1='803.2' x2='1520.5' y2='803.2' stroke='#000' stroke-width='2.2'/>
+<line x1='1359.5' y1='803.2' x2='1440.0' y2='786.3' stroke='#d9480f' stroke-width='3.6' stroke-linecap='round'/>
+<text x='1413.2' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1413.2' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1466.8' y='767.7' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1466.8' y='741.3' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1370.8' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1324.9' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1367.3' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1440.0' y='827.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1512.7' y='834.8' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1555.1' y='775.9' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1509.2' y='729.2' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1482.4' y='672.1' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1397.6' y='672.1' font-size='11' font-weight='700' text-anchor='middle' fill='#000'>1</text>
+<text x='1413.2' y='787.2' font-size='9' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<text x='1466.8' y='787.2' font-size='9' font-weight='700' text-anchor='middle' fill='#000'>0</text>
+<circle cx='1440.0' cy='727.9' r='8' fill='#000'/><text x='1440.0' y='731.9' font-size='10' font-weight='700' fill='#fff' text-anchor='middle'>r</text>
+<circle cx='1440.0' cy='683.8' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='687.3' font-size='10' text-anchor='middle'>a</text>
+<circle cx='1359.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1359.5' y='806.7' font-size='10' text-anchor='middle'>b</text>
+<circle cx='1440.0' cy='763.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='766.5' font-size='10' text-anchor='middle'>c</text>
+<circle cx='1520.5' cy='803.2' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1520.5' y='806.7' font-size='10' text-anchor='middle'>d</text>
+<circle cx='1567.2' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1567.2' y='695.1' font-size='10' text-anchor='middle'>e</text>
+<circle cx='1577.6' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1577.6' y='827.5' font-size='10' text-anchor='middle'>f</text>
+<circle cx='1440.0' cy='868.1' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='871.6' font-size='10' text-anchor='middle'>g</text>
+<circle cx='1302.4' cy='824.0' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1302.4' y='827.5' font-size='10' text-anchor='middle'>h</text>
+<circle cx='1312.8' cy='691.6' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1312.8' y='695.1' font-size='10' text-anchor='middle'>i</text>
+<circle cx='1440.0' cy='631.9' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='635.4' font-size='10' text-anchor='middle'>j</text>
+<circle cx='1440.0' cy='786.3' r='7.5' fill='#fff' stroke='#000' stroke-width='1'/><text x='1440.0' y='789.8' font-size='10' text-anchor='middle'>k</text>
+</svg>

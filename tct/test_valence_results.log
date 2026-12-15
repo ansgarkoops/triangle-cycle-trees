@@ -1,0 +1,9 @@
+n=4: 1 triangulations, 72 rooted runs OK
+n=5: 1 triangulations, 108 rooted runs OK
+n=6: 2 triangulations, 288 rooted runs OK
+n=7: 5 triangulations, 900 rooted runs OK
+n=8: 14 triangulations, 3024 rooted runs OK
+n=9: 50 triangulations, 12600 rooted runs OK
+n=10: 233 triangulations, 67104 rooted runs OK
+random: 120 runs OK (every 4th graph also decoded from real arithmetic-coded bytes)
+total 84216 runs; splits exercised 50223; unforced P/S2 exercised 2756

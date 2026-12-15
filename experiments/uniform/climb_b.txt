@@ -1,0 +1,2 @@
+max 3 start 3.446 end 3.924 accepted 52
+min 4 start 3.402 end 2.751 accepted 61

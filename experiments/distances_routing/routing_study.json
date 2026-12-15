@@ -1,0 +1,32 @@
+{
+ "10000": {
+  "addr_bits_mean": 60.61976197619762,
+  "addr_bits_p99": 120.0,
+  "addr_bits_max": 128,
+  "log2n": 13.287712379549449,
+  "stretch_mean": 1.1018530203152757,
+  "stretch_median": 1.05,
+  "stretch_p90": 1.2727272727272727,
+  "stretch_p99": 1.7778571428571408,
+  "stretch_max": 4.0,
+  "greedy_stretch_mean": 1.2263497237363863,
+  "greedy_stretch_p99": 2.6923846153846136,
+  "greedy_cross_fail": 0.24790499761191442,
+  "greedy_cross_overhead": 0.12896955759964968
+ },
+ "100000": {
+  "addr_bits_mean": 151.38513885138852,
+  "addr_bits_p99": 274.02999999999884,
+  "addr_bits_max": 298,
+  "log2n": 16.609640474436812,
+  "stretch_mean": 1.139309322457286,
+  "stretch_median": 1.0769230769230769,
+  "stretch_p90": 1.3636363636363635,
+  "stretch_p99": 1.8710815939278909,
+  "stretch_max": 3.111111111111111,
+  "greedy_stretch_mean": 1.2237738222077652,
+  "greedy_stretch_p99": 2.3333333333333335,
+  "greedy_cross_fail": 0.2373771964295739,
+  "greedy_cross_overhead": 0.159757560202757
+ }
+}

@@ -1,0 +1,13 @@
+knot sphere: knot with 171 edges, grid sphere 27952 tets, N = 3108 tets, collar 100 layers x 2112 triangles; 661552 tets in all (3 s)
+   dN: {'F': 2112, 'E': 3168, 'V': 1056, 'chi': 0, 'edge_comp': 1, 'manifold': True, 'genus': 1}
+   N (stars of the knot vertices): b1 = 1, |Hom(pi_1, S_3)| = 6   (solid torus: 1, 6)
+   X (the rest of the sphere)    : b1 = 1, |Hom(pi_1, S_3)| = 12   (trefoil exterior: 1, 12; unknot exterior: 1, 6)
+   closed 3-manifold check passed (17 s)
+trefoil sphere, root on the knot: 110633 vertices, 661552 tetrahedra, depth 126
+   pockets by lining type: {'genus 0': 73, 'pinched': 8, 'genus 1': 44, 'genus 2': 2}
+   max depth of a knot vertex: 75
+   levels whose far region is ONE pocket with a genus-1 lining lying strictly inside the collar: 37 levels between 77 and 124
+   example level 95: lining V=1056 E=3168 F=2112 chi=0 components=1 closed 2-manifold=True genus=1
+   far region at depth >= 95: 217550 tets
+   far region: b1 skipped, |Hom(pi_1, S_3)| = 12  (12 = not a solid torus)
+   TCT3D round trip ok: 661552 tets, 128 blocks, prefix 3.459, KT 0.438 bits/tet (187 s)

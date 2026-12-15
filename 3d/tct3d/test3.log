@@ -1,0 +1,4 @@
+complexes 121 (all root flags on 63 of them), round trips 67284, tetrahedra coded 5538330, all checks passed, 505 s
+fallback A symbols in tct mode: 0
+tct mode, non-ring symbols (E, G, A) per family: cyclic 1369/15197, delaunay 6014/80531, flipmix 23083/151085, grid 1686/42120, heegaard 1225/16650, join 162/21656, simplex 0/100, stacked 0/535324, susp 4594/60392
+canonical pockets over all tct runs: {'levels': 15941, 'levels with items = pockets': 13663, 'pockets': 24865, 'sphere lining': 24673, 'genus>=1 lining': 29, 'pinched lining': 163}

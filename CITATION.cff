@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Triangle-Cycle Trees: code, tests and data"
+authors:
+  - family-names: Koops
+    given-names: Ansgar
+version: "1.0"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Triangle-Cycle Trees: a relational coordinate system for planar triangulations"
+  authors:
+    - family-names: Koops
+      given-names: Ansgar
+  year: 2027
+  # Add the arXiv identifier once it is known, e.g.
+  # identifiers:
+  #   - type: other
+  #     value: "arXiv:XXXX.XXXXX"

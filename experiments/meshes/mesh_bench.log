@@ -1,0 +1,6 @@
+bits per vertex, mean over 6 random root darts
+mesh           n |    TCT     EB     AD  Layer | TCT-EB min/max   [s]
+blob       10214 |  1.865  2.080  1.792  1.888 | -0.233 -0.197   [21]
+molecule   10300 |  1.947  2.163  1.843  1.962 | -0.237 -0.148   [18]
+cadbox     10088 |  0.432  0.451  0.368  0.404 | -0.113 +0.014   [17]
+icosphere  10242 |  0.062  0.062  0.017  0.039 | -0.007 +0.006   [18]

@@ -1,0 +1,9 @@
+lazy3 n=4: 24 rooted runs OK [0s]
+lazy3 n=5: 36 rooted runs OK [0s]
+lazy3 n=6: 96 rooted runs OK [0s]
+lazy3 n=7: 300 rooted runs OK [0s]
+lazy3 n=8: 1008 rooted runs OK [0s]
+lazy3 n=9: 4200 rooted runs OK [1s]
+lazy3 n=10: 22368 rooted runs OK [4s]
+lazy3 n=11: 134892 rooted runs OK [24s]
+lazy3 random OK: 153 runs

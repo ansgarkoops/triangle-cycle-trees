@@ -1,0 +1,17 @@
+n = 10000, bits per vertex, benchmark root
+family   |  TG KT  TG CM |  AD KT  AD CM  bytes | H0(val) | TCT CM | EB +LR | splits TG / AD
+uniform  |  4.165  4.055 |  3.498  3.475  3.476 |   3.234 |  3.313 |  3.357 | 2156 / 288
+hull     |  2.665  2.624 |  2.436  2.416  2.418 |   2.430 |  2.429 |  2.579 | 1110 / 9
+stacked  |  4.024  3.871 |  3.004  2.961  2.962 |   2.968 |  2.723 |  3.039 | 3023 / 278
+
+12 random root darts (alternately mirrored), mean / sd, bits per vertex
+uniform  AD 3.4818 sd 0.0046 | TCT 3.3114 sd 0.0031 | AD - TCT per root: mean +0.1704 min +0.1627 max +0.1793
+hull     AD 2.4170 sd 0.0052 | TCT 2.4338 sd 0.0053 | AD - TCT per root: mean -0.0168 min -0.0303 max -0.0035
+stacked  AD 2.9589 sd 0.0051 | TCT 2.7209 sd 0.0032 | AD - TCT per root: mean +0.2380 min +0.2270 max +0.2501
+
+where the AD valence coder spends its bits (bits per vertex, benchmark root)
+decision class                 uniform      hull   stacked
+valences (v6?, v>6?, vu)         3.148     2.398     2.651
+ADD vs other (add?)              0.226     0.014     0.243
+split position (spl)             0.096     0.004     0.062
+P / S2 flags                     0.005     0.000     0.006

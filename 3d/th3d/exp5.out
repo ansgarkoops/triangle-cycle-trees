@@ -1,0 +1,8 @@
+(a) octahedron diagonals: [(0, 1), (2, 5), (3, 4)]
+    vertex-free balls containing all three diagonals: 0
+    with one deep vertex: tets 11  Y-tets: [(0, 1, 2, 3), (0, 2, 4, 5), (1, 3, 4, 5)]
+    pocket lining faces: 8 stacked: False degrees: [4, 4, 4, 4, 4, 4]
+    non-edges of the lining: [(0, 4), (1, 5), (2, 3)]  all are A-edges of the surface: True
+    fillings of the lining: 9 ; every one has an interior edge that is an A-edge of the childside surface: True
+    source + any filler: 7 tets on 6 occurrences, interior edges 3 Y + 1 X, and the X-edge is parallel to an A-edge: M is a multi-complex, not a simplicial complex
+(b) fan over 7-vertex torus: 8 X-tets; boundary == lining: True ; faces in >2 tets: 0 ; chi(link of apex) = -1

@@ -1,0 +1,15 @@
+heegaard(3,3,5): closed 3-manifold check passed; b1(GF2) = 0; |Hom(pi_1, S_3)| = 1 (1-connected: 1)
+two solid tori: 51 vertices, 270 tetrahedra, depth 6
+   level   1: lining V=8 E=18 F=12  chi=2  components=1  closed 2-manifold=True  -> genus 0; shell 66 tets
+   level   2: lining V=11 E=35 F=24  chi=0  components=1  closed 2-manifold=False  -> pinched; shell 57 tets
+   level   3: lining V=9 E=27 F=18  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 54 tets
+   level   4: lining V=9 E=27 F=18  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 54 tets
+   level   5: lining V=9 E=27 F=18  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 27 tets
+   pockets by lining type: {'genus 0': 1, 'pinched': 1, 'genus 1': 3}
+   BFS depths on the nested tori T_l: {1: [1, 2], 2: [2], 3: [3], 4: [4], 5: [5]}
+   far region at depth >= 1: 258 tets, b1 = 0, |Hom(pi_1, S_3)| = 1
+   far region at depth >= 2: 192 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   far region at depth >= 3: 135 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   far region at depth >= 4: 81 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   far region at depth >= 5: 27 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   TCT3D round trip ok: 270 tets, 6 blocks, prefix 3.422, KT 1.692 bits/tet

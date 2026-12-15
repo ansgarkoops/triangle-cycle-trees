@@ -1,0 +1,7 @@
+n=5: fan cuts not giving a tree: 0;  fan-min hist {0: 1}; peel+fan-min hist {0: 1}; all fillings 2, without one-face-per-interior-edge tree cut: 0
+n=6: fan cuts not giving a tree: 0;  fan-min hist {0: 2}; peel+fan-min hist {0: 2}; all fillings 16, without one-face-per-interior-edge tree cut: 0
+n=7: fan cuts not giving a tree: 0;  fan-min hist {0: 5}; peel+fan-min hist {0: 5}; all fillings 270, without one-face-per-interior-edge tree cut: 0
+n=8: fan cuts not giving a tree: 0;  fan-min hist {0: 10, 1: 4}; peel+fan-min hist {0: 14}
+n=9: fan cuts not giving a tree: 0;  fan-min hist {0: 30, 1: 19, 2: 1}; peel+fan-min hist {0: 50}
+sphere#4 degrees [3, 3, 4, 4, 5, 5, 6, 6]: non-shellable filling with 15 tets, 28 edges (K8 has 28), orientable: False
+   tets: [(0, 1, 3, 4), (0, 1, 4, 5), (0, 1, 5, 7), (0, 2, 3, 6), (0, 2, 4, 6), (0, 3, 4, 6), (1, 2, 5, 6), (1, 2, 5, 7), (1, 2, 6, 7), (2, 3, 4, 7), (2, 3, 5, 6), (2, 3, 5, 7), (2, 4, 6, 7), (3, 4, 6, 7), (3, 5, 6, 7)]

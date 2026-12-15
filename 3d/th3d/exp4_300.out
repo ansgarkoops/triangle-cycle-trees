@@ -1,0 +1,25 @@
+N=300 seeds=20
+level                                                1       2       3       4       5
+A-edges                                            786    4019    7841    5131     211
+A-faces                                            524    2698    5309    3529     121
+Y-edges                                             89     799    2496    1474       5
+Y-edges threaded (link all deep)                     0       0      18       3       0
+Y-faces membrane (same pocket both sides)            7      46     110      25       0
+Y-faces pocket|pocket                                0       0       9      13       0
+Y-faces tet|pocket                                 149    1090    2176     585       0
+Y-faces tet|tet                                     13     460    3148    3344      25
+Y-faces with 0 Y-edges                               0       6      98     275       8
+Y-faces with 1 Y-edges                             155    1195    2964    1776      16
+Y-faces with 2 Y-edges                              12     349    1942    1591       1
+Y-faces with 3 Y-edges                               2      46     439     325       0
+Y-tets                                              80     798    2960    2518      32
+Z-faces (layer on both sides)                        0      40     199     345      43
+max lining genus                                     0       0       1       0       0
+pockets                                             20      20      23      23       0
+pockets b1(K[W])>0                                   0       0      11       3       0
+pockets lining = one sphere                         20      20      21      23       0
+pockets lining = one sphere, unpinched              14       1       4      15       0
+pockets lining disconnected                          0       0       0       0       0
+pockets lining has genus>0 component                 0       0       2       0       0
+pockets sphere lining but b1>0 (threaded)            0       0       9       3       0
+|C|                                                302    1362    2566    1648     122

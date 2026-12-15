@@ -1,0 +1,21 @@
+heegaard(4,4,8): closed 3-manifold check passed; b1(GF2) = 0; |Hom(pi_1, S_3)| = 1 (1-connected: 1)
+two solid tori: 136 vertices, 768 tetrahedra, depth 9
+   level   1: lining V=10 E=24 F=16  chi=2  components=1  closed 2-manifold=True  -> genus 0; shell 92 tets
+   level   2: lining V=25 E=72 F=48  chi=1  components=1  closed 2-manifold=False  -> pinched; shell 132 tets
+   level   3: lining V=16 E=48 F=32  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 96 tets
+   level   4: lining V=16 E=48 F=32  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 96 tets
+   level   5: lining V=16 E=48 F=32  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 96 tets
+   level   6: lining V=16 E=48 F=32  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 96 tets
+   level   7: lining V=16 E=48 F=32  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 96 tets
+   level   8: lining V=16 E=48 F=32  chi=0  components=1  closed 2-manifold=True  -> genus 1; shell 48 tets
+   pockets by lining type: {'genus 0': 1, 'pinched': 1, 'genus 1': 6}
+   BFS depths on the nested tori T_l: {1: [1, 2], 2: [2], 3: [3], 4: [4], 5: [5], 6: [6], 7: [7], 8: [8]}
+   far region at depth >= 1: 752 tets, b1 = 0, |Hom(pi_1, S_3)| = 1
+   far region at depth >= 2: 660 tets, b1 = 0, |Hom(pi_1, S_3)| = 1
+   far region at depth >= 3: 528 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   far region at depth >= 4: 432 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   far region at depth >= 5: 336 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   far region at depth >= 6: 240 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   far region at depth >= 7: 144 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   far region at depth >= 8: 48 tets, b1 = 1, |Hom(pi_1, S_3)| = 6
+   TCT3D round trip ok: 768 tets, 9 blocks, prefix 3.374, KT 1.148 bits/tet

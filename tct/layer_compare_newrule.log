@@ -1,0 +1,20 @@
+n = 10000, bits per vertex, benchmark root
+family   | Layer KT Layer CM   bytes |  TCT CM | EB CM sel  EB +LR | stats
+uniform  |    3.581    3.505   3.506 |   3.313 |     3.359   3.357 | {'contours': 896, 'branching': 398, 'bubbles': 2939, 'chords': 343, 'returns': 1974, 'walks': 987, 'layers': 25, 'late_bubbles': 5}
+hull     |    2.522    2.501   2.501 |   2.429 |     2.578   2.579 | {'contours': 87, 'branching': 19, 'bubbles': 1468, 'chords': 22, 'returns': 418, 'walks': 90, 'layers': 63, 'late_bubbles': 0}
+stacked  |    2.949    2.825   2.826 |   2.723 |     3.038   3.039 | {'contours': 1377, 'branching': 630, 'bubbles': 3621, 'chords': 841, 'returns': 2716, 'walks': 1830, 'layers': 8, 'late_bubbles': 30}
+
+12 random root darts (alternately mirrored), mean / sd, bits per vertex
+uniform  Layer 3.5018 sd 0.0058 | TCT 3.3114 sd 0.0031 | Layer - TCT per root: mean +0.1904 min +0.1828 max +0.2028
+hull     Layer 2.5054 sd 0.0033 | TCT 2.4338 sd 0.0053 | Layer - TCT per root: mean +0.0716 min +0.0650 max +0.0789
+stacked  Layer 2.8335 sd 0.0049 | TCT 2.7209 sd 0.0032 | Layer - TCT per root: mean +0.1126 min +0.1045 max +0.1236
+
+where the bits go (bits per vertex, benchmark root): TCT / Layer / difference
+decision class                                    uniform                     hull                  stacked
+region start N? / bubble flags       0.304  0.724  +0.420     0.029  0.489  +0.460     0.468  0.629  +0.162
+T / bubble positions                 0.231  0.437  +0.206     0.047  0.126  +0.079     0.323  0.419  +0.096
+new vertex? (N)                      1.478  1.475  -0.003     1.702  1.692  -0.010     1.183  1.176  -0.006
+side (contour vs child)              0.338  0.335  -0.004     0.129  0.133  +0.004     0.132  0.128  -0.004
+contour offset L(d)                  0.678  0.239  -0.439     0.496  0.034  -0.462     0.298  0.153  -0.145
+return rank P(q)                     0.283  0.295  +0.012     0.026  0.026  -0.000     0.319  0.318  -0.000
+total (incl. root degree)            3.313  3.505  +0.192     2.429  2.501  +0.071     2.723  2.825  +0.102

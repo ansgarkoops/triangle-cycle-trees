@@ -1,0 +1,8 @@
+layer n=4: 24 rooted runs OK [0s]  {'runs': 24, 'branching': 0, 'bubbles': 24, 'late_bubbles': 0, 'chords': 0}
+layer n=5: 36 rooted runs OK [0s]  {'runs': 60, 'branching': 0, 'bubbles': 72, 'late_bubbles': 0, 'chords': 0}
+layer n=6: 96 rooted runs OK [0s]  {'runs': 156, 'branching': 0, 'bubbles': 148, 'late_bubbles': 0, 'chords': 0}
+layer n=7: 300 rooted runs OK [0s]  {'runs': 456, 'branching': 0, 'bubbles': 520, 'late_bubbles': 0, 'chords': 8}
+layer n=8: 1008 rooted runs OK [1s]  {'runs': 1464, 'branching': 0, 'bubbles': 2028, 'late_bubbles': 0, 'chords': 52}
+layer n=9: 4200 rooted runs OK [4s]  {'runs': 5664, 'branching': 36, 'bubbles': 10192, 'late_bubbles': 0, 'chords': 482}
+layer n=10: 22368 rooted runs OK [25s]  {'runs': 28032, 'branching': 766, 'bubbles': 61108, 'late_bubbles': 12, 'chords': 3474}
+layer random OK: 672 runs (hull / flip-mixed / stacked / nested, n <= 300); exhaustive total 28032  {'runs': 28704, 'branching': 2952, 'bubbles': 80666, 'late_bubbles': 88, 'chords': 5928}

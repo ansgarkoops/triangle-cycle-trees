@@ -1,0 +1,5 @@
+n = 10000, bits per vertex
+family   | TCT before  lazy2 KT  lazy2 CM    CM+P   bytes |  EB KT best k EB KT sel EB CM hist EB CM sel  sel+LR
+uniform  |      3.635     3.374     3.326   3.313   3.314 |     3.447 (k=2)     3.382      3.395     3.359   3.357
+hull     |      2.548     2.474     2.429   2.429   2.430 |     2.626 (k=3)     2.594      2.606     2.578   2.579
+stacked  |      3.452     2.838     2.723   2.723   2.724 |     3.192 (k=3)     3.088      3.143     3.038   3.039

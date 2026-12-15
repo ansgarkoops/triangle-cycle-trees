@@ -1,0 +1,11 @@
+n=4: all rooted runs OK (total 24)
+n=5: all rooted runs OK (total 60)
+n=6: all rooted runs OK (total 156)
+n=7: all rooted runs OK (total 456)
+n=8: all rooted runs OK (total 1464)
+n=9: all rooted runs OK (total 5664)
+n=10: all rooted runs OK (total 28032)
+random: 60 graphs OK
+benchmark uniform: 988 tree nodes, 102 split nodes: OK
+benchmark hull: 91 tree nodes, 20 split nodes: OK
+benchmark stacked: 1831 tree nodes, 211 split nodes: OK

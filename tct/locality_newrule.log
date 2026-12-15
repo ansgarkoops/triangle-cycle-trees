@@ -1,0 +1,9 @@
+uniform  n=3000  same root, next edge: faces in unchanged TCs: 100.0%
+uniform  n=3000  neighbour root: vertices with unchanged depth: 40.5%
+uniform  n=3000  neighbour root: faces in unchanged TCs: 55.4%
+delaunay n=3000  same root, next edge: faces in unchanged TCs: 100.0%
+delaunay n=3000  neighbour root: vertices with unchanged depth: 50.0%
+delaunay n=3000  neighbour root: faces in unchanged TCs: 6.7%
+--- symbol level
+uniform  symbols reusable verbatim: same root next edge 98.1%, neighbour root 54.1%
+delaunay symbols reusable verbatim: same root next edge 39.8%, neighbour root 6.4%

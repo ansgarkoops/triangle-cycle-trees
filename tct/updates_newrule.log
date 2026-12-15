@@ -1,0 +1,15 @@
+uniform  n=3000  same root, next edge: faces in unchanged TCs: 100.0%
+uniform  n=3000  neighbour root: vertices with unchanged depth: 40.5%
+uniform  n=3000  neighbour root: faces in unchanged TCs: 55.4%
+delaunay n=3000  same root, next edge: faces in unchanged TCs: 100.0%
+delaunay n=3000  neighbour root: vertices with unchanged depth: 50.0%
+delaunay n=3000  neighbour root: faces in unchanged TCs: 6.7%
+--- symbol level
+uniform  symbols reusable verbatim: same root next edge 98.1%, neighbour root 54.1%
+delaunay symbols reusable verbatim: same root next edge 39.8%, neighbour root 6.4%
+uniform  n=3000 insert vertex             : code reused verbatim median 99.4%, worst 94.6%
+uniform  n=3000 delete vertex (deg 3)     : code reused verbatim median 99.4%, worst 94.6%
+uniform  n=3000 flip edge (delete + add)  : code reused verbatim median 98.8%, worst 85.6%
+delaunay n=3000 insert vertex             : code reused verbatim median 96.8%, worst 91.6%
+delaunay n=3000 delete vertex (deg 3)     : code reused verbatim median 96.8%, worst 91.6%
+delaunay n=3000 flip edge (delete + add)  : code reused verbatim median 95.8%, worst 73.5%

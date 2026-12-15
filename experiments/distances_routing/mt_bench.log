@@ -1,0 +1,3 @@
+uniform  M(T) tree form: 4.041 bits/vertex, round trip ok [1s]
+hull     M(T) tree form: 2.686 bits/vertex, round trip ok [0s]
+stacked  M(T) tree form: 3.098 bits/vertex, round trip ok [1s]

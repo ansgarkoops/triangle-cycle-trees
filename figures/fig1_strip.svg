@@ -1,0 +1,43 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 972 320' width='972' height='320' font-family='Lato, Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='white'/>
+<defs><marker id='ar' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0 0L10 5L0 10z' fill='#444'/></marker></defs>
+<polygon points='318.0,190 430.0,190 150.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='262.0' y='139.0' font-size='17' font-weight='700' text-anchor='middle'>0</text>
+<polygon points='430.0,190 150.0,70 262.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='318.0' y='133.0' font-size='17' font-weight='700' text-anchor='middle'>1</text>
+<polygon points='430.0,190 262.0,70 374.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='374.0' y='133.0' font-size='17' font-weight='700' text-anchor='middle'>1</text>
+<polygon points='430.0,190 542.0,190 374.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='430.0' y='139.0' font-size='17' font-weight='700' text-anchor='middle'>0</text>
+<polygon points='542.0,190 374.0,70 486.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='486.0' y='133.0' font-size='17' font-weight='700' text-anchor='middle'>1</text>
+<polygon points='542.0,190 486.0,70 598.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='542.0' y='133.0' font-size='17' font-weight='700' text-anchor='middle'>1</text>
+<polygon points='542.0,190 654.0,190 598.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='598.0' y='139.0' font-size='17' font-weight='700' text-anchor='middle'>0</text>
+<polygon points='654.0,190 598.0,70 710.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='654.0' y='133.0' font-size='17' font-weight='700' text-anchor='middle'>1</text>
+<polygon points='654.0,190 710.0,70 822.0,70' fill='#ececec' stroke='#222' stroke-width='1.2'/>
+<text x='710.0' y='133.0' font-size='17' font-weight='700' text-anchor='middle'>1</text>
+<polyline points='318.0,190 430.0,190 542.0,190 654.0,190' fill='none' stroke='#000' stroke-width='3'/>
+<polyline points='150.0,70 262.0,70 374.0,70 486.0,70 598.0,70 710.0,70 822.0,70' fill='none' stroke='#000' stroke-width='3'/>
+<line x1='318.0' y1='190' x2='150.0' y2='70' stroke='#d9480f' stroke-width='4.5' stroke-linecap='round'/>
+<line x1='654.0' y1='190' x2='822.0' y2='70' stroke='#d9480f' stroke-width='4.5' stroke-linecap='round'/>
+<circle cx='318.0' cy='190' r='4.5' fill='#000'/><text x='318.0' y='214' font-size='14' text-anchor='middle' font-weight='700'>a</text><text x='318.0' y='230' font-size='12' fill='#555' text-anchor='middle'>p<tspan font-size='9' dy='3'>0</tspan></text>
+<circle cx='430.0' cy='190' r='4.5' fill='#000'/><text x='430.0' y='214' font-size='14' text-anchor='middle' font-weight='700'>b</text><text x='430.0' y='230' font-size='12' fill='#555' text-anchor='middle'>p<tspan font-size='9' dy='3'>1</tspan></text>
+<circle cx='542.0' cy='190' r='4.5' fill='#000'/><text x='542.0' y='214' font-size='14' text-anchor='middle' font-weight='700'>d</text><text x='542.0' y='230' font-size='12' fill='#555' text-anchor='middle'>p<tspan font-size='9' dy='3'>2</tspan></text>
+<circle cx='654.0' cy='190' r='4.5' fill='#000'/><text x='654.0' y='214' font-size='14' text-anchor='middle' font-weight='700'>a</text><text x='654.0' y='230' font-size='12' fill='#555' text-anchor='middle'>p<tspan font-size='9' dy='3'>0</tspan></text>
+<circle cx='150.0' cy='70' r='4.5' fill='#000'/><text x='150.0' y='57' font-size='14' text-anchor='middle' font-weight='700'>i</text><text x='150.0' y='39' font-size='12' fill='#555' text-anchor='middle'>c<tspan font-size='9' dy='3'>0</tspan></text>
+<circle cx='262.0' cy='70' r='4.5' fill='#000'/><text x='262.0' y='57' font-size='14' text-anchor='middle' font-weight='700'>h</text><text x='262.0' y='39' font-size='12' fill='#555' text-anchor='middle'>c<tspan font-size='9' dy='3'>1</tspan></text>
+<circle cx='374.0' cy='70' r='4.5' fill='#000'/><text x='374.0' y='57' font-size='14' text-anchor='middle' font-weight='700'>g</text><text x='374.0' y='39' font-size='12' fill='#555' text-anchor='middle'>c<tspan font-size='9' dy='3'>2</tspan></text>
+<circle cx='486.0' cy='70' r='4.5' fill='#000'/><text x='486.0' y='57' font-size='14' text-anchor='middle' font-weight='700'>f</text><text x='486.0' y='39' font-size='12' fill='#555' text-anchor='middle'>c<tspan font-size='9' dy='3'>3</tspan></text>
+<circle cx='598.0' cy='70' r='4.5' fill='#000'/><text x='598.0' y='57' font-size='14' text-anchor='middle' font-weight='700'>e</text><text x='598.0' y='39' font-size='12' fill='#555' text-anchor='middle'>c<tspan font-size='9' dy='3'>4</tspan></text>
+<circle cx='710.0' cy='70' r='4.5' fill='#000'/><text x='710.0' y='57' font-size='14' text-anchor='middle' font-weight='700'>j</text><text x='710.0' y='39' font-size='12' fill='#555' text-anchor='middle'>c<tspan font-size='9' dy='3'>5</tspan></text>
+<circle cx='822.0' cy='70' r='4.5' fill='#000'/><text x='822.0' y='57' font-size='14' text-anchor='middle' font-weight='700'>i</text><text x='822.0' y='39' font-size='12' fill='#555' text-anchor='middle'>c<tspan font-size='9' dy='3'>0</tspan></text>
+<text x='20' y='75' font-size='14' font-weight='700'>childside</text><text x='20' y='93' font-size='12'>1-faces step here</text>
+<text x='20' y='195' font-size='14' font-weight='700'>parentside</text><text x='20' y='213' font-size='12'>0-faces step here</text>
+<text x='212.0' y='135.0' font-size='12' text-anchor='end'>e<tspan font-size='9' dy='3'>0</tspan></text>
+<line x1='190' y1='270' x2='350' y2='270' stroke='#444' stroke-width='1.5' marker-end='url(#ar)'/><text x='360' y='274' font-size='12' fill='#444'>direction of travel</text>
+<text x='546.0' y='274' font-size='16'>w(T<tspan font-size='11' dy='4'>1</tspan><tspan dy='-4'>)</tspan> = <tspan font-family='DejaVu Sans Mono, monospace' font-weight='700' letter-spacing='2'>011011011</tspan></text>
+<text x='760.0' y='135.0' font-size='12'>e<tspan font-size='9' dy='3'>0</tspan></text><text x='852.0' y='126.0' font-size='12' fill='#444'>same rung:</text><text x='852.0' y='142.0' font-size='12' fill='#444'>the ring</text><text x='852.0' y='158.0' font-size='12' fill='#444'>closes</text>
+</svg>

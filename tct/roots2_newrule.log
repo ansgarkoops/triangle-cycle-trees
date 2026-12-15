@@ -1,0 +1,3 @@
+uniform  TCT mean 3.3127 sd 0.0028 min 3.3068 | EB mean 3.3557 sd 0.0041 min 3.3489   (no header needed: the decoder does not use the root identity)
+hull     TCT mean 2.4337 sd 0.0047 min 2.4266 | EB mean 2.5893 sd 0.0067 min 2.5797   (no header needed: the decoder does not use the root identity)
+stacked  TCT mean 2.7208 sd 0.0037 min 2.7166 | EB mean 3.0326 sd 0.0032 min 3.0279   (no header needed: the decoder does not use the root identity)

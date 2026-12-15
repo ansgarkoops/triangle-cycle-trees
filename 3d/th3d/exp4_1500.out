@@ -1,0 +1,25 @@
+N=1500 seeds=3
+level                                                1       2       3       4       5       6       7
+A-edges                                            102     959    3266    4160    3255    2051     106
+A-faces                                             68     641    2204    2822    2225    1419      60
+Y-edges                                              9     149     871    1231     967     679       0
+Y-edges threaded (link all deep)                     0       0       1       2       5       2       0
+Y-faces membrane (same pocket both sides)            0       5      38      50      25      17       0
+Y-faces pocket|pocket                                0       0       1       0       8       4       0
+Y-faces tet|pocket                                  16     222    1018    1200     816     321       0
+Y-faces tet|tet                                      2      67     752    1447    1367    1406       4
+Y-faces with 0 Y-edges                               0       0      17      55      62     112       4
+Y-faces with 1 Y-edges                              16     231    1179    1577    1186     775       0
+Y-faces with 2 Y-edges                               2      60     527     891     807     706       0
+Y-faces with 3 Y-edges                               0       3      86     174     161     155       0
+Y-tets                                               9     145     938    1468    1255    1067      11
+Z-faces (layer on both sides)                        0       5      56     118     115     113      24
+max lining genus                                     0       0       0       0       1       1       0
+pockets                                              3       3       4       4       7       6       0
+pockets b1(K[W])>0                                   0       0       1       2       2       2       0
+pockets lining = one sphere                          3       3       4       4       6       5       0
+pockets lining = one sphere, unpinched               3       0       1       1       4       4       0
+pockets lining disconnected                          0       0       0       0       0       0       0
+pockets lining has genus>0 component                 0       0       0       0       1       1       0
+pockets sphere lining but b1>0 (threaded)            0       0       1       2       1       1       0
+|C|                                                 40     324    1068    1344    1038     632      54

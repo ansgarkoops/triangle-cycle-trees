@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+depthmap_out/
+*.pkl
+!data/*.pkl

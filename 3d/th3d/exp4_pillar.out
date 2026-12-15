@@ -1,0 +1,8 @@
+pillar example tube=0: 16 vertices, 47 tets, edge (0,1) present: True link of (0,1): [10, 11, 12, 13, 14]
+   level 1 pocket size 5 b1=1 lining genera [0] pinched=False
+  level 1 |C|=10 {'A-edges': 24, 'A-faces': 16, 'Y-edges': 1, 'Y-edges threaded (link all deep)': 1, 'pockets': 1, 'pockets b1(K[W])>0': 1, 'pockets lining = one sphere': 1, 'pockets lining = one sphere, unpinched': 1, 'pockets sphere lining but b1>0 (threaded)': 1}
+  level 2 |C|=5 {'A-edges': 5}
+pillar example tube=1: 95 vertices, 481 tets, edge (0,1) present: True link of (0,1): [14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91]
+   level 1 pocket size 48 b1=1 lining genera [0] pinched=False
+  level 1 |C|=46 {'A-edges': 132, 'A-faces': 88, 'Y-edges': 9, 'Y-edges threaded (link all deep)': 1, 'Y-faces tet|pocket': 16, 'Y-faces with 1 Y-edges': 16, 'Y-tets': 8, 'pockets': 1, 'pockets b1(K[W])>0': 1, 'pockets lining = one sphere': 1, 'pockets lining = one sphere, unpinched': 1, 'pockets sphere lining but b1>0 (threaded)': 1}
+  level 2 |C|=48 {'A-edges': 144, 'A-faces': 96, 'Y-edges': 5, 'Y-faces tet|tet': 46, 'Y-faces with 0 Y-edges': 31, 'Y-faces with 1 Y-edges': 15, 'Y-tets': 41, 'Z-faces (layer on both sides)': 24}
