@@ -1,0 +1,48 @@
+n = 1000  pairs 20000
+  fixed  stretch mean 1.175  median 1.091  p90 1.500  p99 2.250  max 5.50  exact 46.6%
+  pass_  stretch mean 1.170  median 1.083  p90 1.500  p99 2.250  max 5.50  exact 47.6%
+  best   stretch mean 1.101  median 1.000  p90 1.333  p99 2.000  max 5.00  exact 64.3%
+  sibling-pocket pairs 44.0%; of these share a pass 52.1%; pass reachable by descent from both 3.1%
+  sibling pairs: shortest path = lower bound 3.1%
+  pass route changed the answer in 1.0% of all pairs
+  all               over high ground 0.6%
+  sibling           over high ground 0.2%
+  same TC/ancestor  over high ground 0.9%
+  worst 1% by fixed: over high ground 4.0%, sibling 25.0%, mean stretch 2.72
+     fixed high=True  mean 1.521 p99 3.000
+     fixed high=False mean 1.173 p99 2.250
+  worst 1% by best : over high ground 7.0%, sibling 14.0%, mean stretch 2.30
+     best  high=True  mean 1.485 p99 3.000
+     best  high=False mean 1.099 p99 2.000
+n = 10000  pairs 3000
+  fixed  stretch mean 1.159  median 1.094  p90 1.417  p99 2.000  max 3.50  exact 34.0%
+  pass_  stretch mean 1.157  median 1.091  p90 1.412  p99 2.000  max 3.50  exact 34.4%
+  best   stretch mean 1.112  median 1.048  p90 1.316  p99 1.833  max 3.00  exact 46.7%
+  sibling-pocket pairs 67.5%; of these share a pass 42.3%; pass reachable by descent from both 0.8%
+  sibling pairs: shortest path = lower bound 0.8%
+  pass route changed the answer in 0.4% of all pairs
+  all               over high ground 0.3%
+  sibling           over high ground 0.0%
+  same TC/ancestor  over high ground 1.0%
+  worst 1% by fixed: over high ground 3.3%, sibling 36.7%, mean stretch 2.41
+     fixed high=True  mean 1.473 p99 2.222
+     fixed high=False mean 1.158 p99 2.000
+  worst 1% by best : over high ground 3.3%, sibling 46.7%, mean stretch 2.06
+     best  high=True  mean 1.448 p99 2.222
+     best  high=False mean 1.111 p99 1.818
+n = 100000  pairs 4000
+  fixed  stretch mean 1.210  median 1.135  p90 1.500  p99 2.143  max 4.33  exact 18.8%
+  pass_  stretch mean 1.210  median 1.135  p90 1.500  p99 2.143  max 4.33  exact 18.8%
+  best   stretch mean 1.173  median 1.095  p90 1.458  p99 2.042  max 3.44  exact 26.5%
+  sibling-pocket pairs 77.8%; of these share a pass 34.7%; pass reachable by descent from both 0.1%
+  sibling pairs: shortest path = lower bound 0.1%
+  pass route changed the answer in 0.1% of all pairs
+  all               over high ground 1.0%
+  sibling           over high ground 0.6%
+  same TC/ancestor  over high ground 2.1%
+  worst 1% by fixed: over high ground 2.5%, sibling 57.5%, mean stretch 2.54
+     fixed high=True  mean 1.348 p99 2.167
+     fixed high=False mean 1.209 p99 2.120
+  worst 1% by best : over high ground 2.5%, sibling 67.5%, mean stretch 2.32
+     best  high=True  mean 1.326 p99 2.083
+     best  high=False mean 1.171 p99 2.000

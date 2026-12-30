@@ -1,0 +1,6 @@
+1000 fixed pairs 20000 graphs 100 median 1.09 p90 1.50 p99 2.25 worst 5.50 exact 47% mean 1.175
+1000 best pairs 20000 graphs 100 median 1.00 p90 1.33 p99 2.00 worst 5.00 exact 64% mean 1.101
+10000 fixed pairs 3000 graphs 20 median 1.09 p90 1.42 p99 2.00 worst 3.50 exact 34% mean 1.159
+10000 best pairs 3000 graphs 20 median 1.05 p90 1.32 p99 1.83 worst 3.00 exact 47% mean 1.112
+100000 fixed pairs 4000 graphs 8 median 1.14 p90 1.50 p99 2.14 worst 4.33 exact 19% mean 1.210
+100000 best pairs 4000 graphs 8 median 1.10 p90 1.46 p99 2.04 worst 3.44 exact 27% mean 1.173
