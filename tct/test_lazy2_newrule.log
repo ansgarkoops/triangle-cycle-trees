@@ -1,0 +1,8 @@
+lazy2 n=4: 24 rooted runs OK [0s]
+lazy2 n=5: 36 rooted runs OK [0s]
+lazy2 n=6: 96 rooted runs OK [0s]
+lazy2 n=7: 300 rooted runs OK [0s]
+lazy2 n=8: 1008 rooted runs OK [1s]
+lazy2 n=9: 4200 rooted runs OK [3s]
+lazy2 n=10: 22368 rooted runs OK [19s]
+lazy2 random OK: 603 runs (hull / flip-mixed / stacked / nested, n <= 300); exhaustive total 28032

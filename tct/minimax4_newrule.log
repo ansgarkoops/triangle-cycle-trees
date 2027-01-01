@@ -1,0 +1,8 @@
+cone over fan      255-gon (n=256): code C rooted at apex 3.01, worst root 3.95 bits/vertex; Edgebreaker 3.96
+cone over zigzag   255-gon (n=256): code C rooted at apex 3.01, worst root 3.95 bits/vertex; Edgebreaker 3.96
+cone over balanced 255-gon (n=256): code C rooted at apex 3.14, worst root 4.20 bits/vertex; Edgebreaker 3.96
+round 0: minimax over pool 4.070 bits/vertex; adversary finds 5.015; ring probs {'N': 0.49, 'L': 0.136, 'H': 0.064, 'J': 0.055, 'P': 0.255}, rho 0.71  [18s]
+round 1: minimax over pool 4.308 bits/vertex; adversary finds 4.807; ring probs {'N': 0.385, 'L': 0.101, 'H': 0.142, 'J': 0.112, 'P': 0.261}, rho 0.75  [23s]
+round 2: minimax over pool 4.454 bits/vertex; adversary finds 4.594; ring probs {'N': 0.442, 'L': 0.174, 'H': 0.097, 'J': 0.079, 'P': 0.208}, rho 0.71  [33s]
+round 3: minimax over pool 4.478 bits/vertex; adversary finds 4.593; ring probs {'N': 0.464, 'L': 0.137, 'H': 0.105, 'J': 0.091, 'P': 0.204}, rho 0.73  [18s]
+round 4: minimax over pool 4.549 bits/vertex; adversary finds 4.510; ring probs {'N': 0.467, 'L': 0.148, 'H': 0.113, 'J': 0.066, 'P': 0.206}, rho 0.69  [21s]

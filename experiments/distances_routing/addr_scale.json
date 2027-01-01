@@ -1,0 +1,54 @@
+{
+ "100": {
+  "log2n": 6.6,
+  "paper_mean": 7.0,
+  "paper_max": 9,
+  "heavy_mean": 12.0,
+  "heavy_max": 17,
+  "lining_mean": 12.3,
+  "lining_max": 18,
+  "depth_mean": 3.2,
+  "depth_max": 7,
+  "ties_for_first": "0/7",
+  "ties_any": "1/7"
+ },
+ "1000": {
+  "log2n": 10.0,
+  "paper_mean": 18.7,
+  "paper_max": 30,
+  "heavy_mean": 19.5,
+  "heavy_max": 27,
+  "lining_mean": 20.4,
+  "lining_max": 32,
+  "depth_mean": 6.2,
+  "depth_max": 11,
+  "ties_for_first": "4/38",
+  "ties_any": "23/38"
+ },
+ "10000": {
+  "log2n": 13.3,
+  "paper_mean": 60.6,
+  "paper_max": 128,
+  "heavy_mean": 35.4,
+  "heavy_max": 57,
+  "lining_mean": 38.4,
+  "lining_max": 65,
+  "depth_mean": 18.1,
+  "depth_max": 38,
+  "ties_for_first": "29/359",
+  "ties_any": "181/359"
+ },
+ "100000": {
+  "log2n": 16.6,
+  "paper_mean": 151.4,
+  "paper_max": 298,
+  "heavy_mean": 54.3,
+  "heavy_max": 83,
+  "lining_mean": 58.0,
+  "lining_max": 95,
+  "depth_mean": 33.0,
+  "depth_max": 63,
+  "ties_for_first": "320/3320",
+  "ties_any": "1705/3320"
+ }
+}

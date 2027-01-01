@@ -1,4 +1,4 @@
-<!-- README.md  version 2.1  (2026-12-30: tables renumbered to the current arXiv version (19 figures); new folder experiments/flip_samples (routing stretch, operad check); new figure scripts; WG figure map updated) -->
+<!-- README.md  version 2.3  (2027-01-01: address-length scripts for Section 11.3 added) -->
 # Triangle-Cycle Trees: code, tests and data
 
 This repository holds the code, test logs and data behind the paper
@@ -56,6 +56,7 @@ Section, appendix and figure numbers refer to the arXiv version of the paper.
 | Section 11.2, Appendix C.11 (bounds for pairs) | `experiments/distances_routing/pair_bound.py`, `timing.py` | results in `pair_bound.json` |
 | Section 11.3, Appendix C.11 (route stretch, best landing points, "Where the error sits") | `experiments/flip_samples/route_morse.py`, `stretch_stats.py`, `route_morse_report.py`; samples from `flip.c` via `sample.py` | results in `route_morse_<n>.json` and the two logs; commands in `experiments/flip_samples/README.md` |
 | Section 11.3, Appendix C.11 (local crossing, several trees, distributed construction) | `experiments/distances_routing/routing_study.py`, `routing_open.py` | results in `routing_study.json`, `routing_open.json` |
+| Section 11.3 (shorter addresses, largest child first) | `experiments/distances_routing/addr_variants.py`, `addr_scale.py` | results in `addr_variants.json`, `addr_scale.json` |
 | Appendix B.2 (peaks and passes) | `experiments/flip_samples/route_morse.py` (tests of passes and of pairs over higher ground) | `route_morse_report.log` |
 | Appendix E.2 (the operad of TC trees) | `experiments/flip_samples/graft_test.py`, `graft_control.py`, `tct_graft.py` | logs `graft_test_*.log`, `graft_control_*.log` |
 | Section 7, M(T) | `experiments/distances_routing/tct_rec.py`, `tct_tree.py`, `tct_code.py`, `mop.py` | tree form of the code and the relation graph M(T); `mt_bench.py` codes the Section 8.1 benchmark graphs with it (log `mt_bench.log`; not in the paper) |
@@ -101,3 +102,22 @@ The rest of the kit (`depthmap.py`, its own README) makes new pictures of the sa
 
 Code: MIT licence (`LICENSE`). Data, logs and figures: Creative Commons Attribution 4.0 (`LICENSE-DATA`).
 If you use this work, please cite the paper (see `CITATION.cff`).
+
+## Re-runs of 31 December 2026
+
+Appendices C.1, C.2, C.8 and C.9, and the test counts of the peeling coder in C.3, had no saved output. They were
+re-run from this repository with the current maze rule; the logs are in `tct/`:
+
+| Appendix | Command (in `tct/`) | Log |
+| --- | --- | --- |
+| C.1 eager coder: prefix code and compressed sizes | `python3 measure4.py 10000` | `measure4_newrule.log` |
+| C.2 lazy Y | `python3 measure_lazy.py 10000` | `measure_lazy_newrule.log` |
+| C.3 tests of the peeling coder (28,032 + 603 runs) | `python3 test_lazy2.py 10` | `test_lazy2_newrule.log` |
+| C.8 general planar graphs | `python3 measure_general.py` | `measure_general_newrule.log` |
+| C.9.1 exact worst case, n = 4–11 | `python3 worst_exhaustive.py 11` | `worst_exhaustive_11_newrule.log` |
+| C.9.1 adversarial worst case, code C | `python3 adversary.py C`; `python3 adversary_big.py C 240 40` | `adversary_C_newrule.log`, `adversary_big_C_240_40_newrule.log` |
+| C.9.1 offset-free chords: tests, average, minimax | `python3 test_lazy4.py 9`; `python3 avg4.py`; `python3 minimax4.py` | `test_lazy4_9_newrule.log`, `avg4_newrule.log`, `minimax4_newrule.log` |
+| C.9.2 offset-free returns: tests, average, minimax, slope | `python3 avg5.py`; `python3 minimax5.py`; `python3 slope5.py` (tests: `lazy5_10.log`) | `avg5_newrule.log`, `minimax5_newrule.log`, `slope5_newrule.log` |
+| C.9 hand-built families | `python3 families.py 255` | `families_255_newrule.log` |
+
+All scripts are seeded, so these runs repeat exactly.

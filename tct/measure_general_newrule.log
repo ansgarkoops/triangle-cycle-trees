@@ -1,0 +1,10 @@
+uniform  edges kept 1.0 (3.00 per vertex): triangulation 3.94 + flags 0.00 = 3.95 bits/vertex
+uniform  edges kept 0.9 (2.70 per vertex): triangulation 3.96 + flags 1.42 = 5.38 bits/vertex
+uniform  edges kept 0.7 (2.11 per vertex): triangulation 3.96 + flags 2.64 = 6.60 bits/vertex
+uniform  edges kept 0.5 (1.51 per vertex): triangulation 3.94 + flags 3.00 = 6.94 bits/vertex
+delaunay edges kept 1.0 (3.00 per vertex): triangulation 2.75 + flags 0.00 = 2.76 bits/vertex
+delaunay edges kept 0.9 (2.70 per vertex): triangulation 2.75 + flags 1.40 = 4.15 bits/vertex
+delaunay edges kept 0.7 (2.09 per vertex): triangulation 2.74 + flags 2.66 = 5.40 bits/vertex
+delaunay edges kept 0.5 (1.51 per vertex): triangulation 2.75 + flags 3.00 = 5.75 bits/vertex
+grid 30x30: triangulation 0.52 + flags 2.17 = 2.69 bits/vertex
+random tree 900: triangulation 3.57 + flags 2.67 = 6.24 bits/vertex

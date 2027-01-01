@@ -1,0 +1,3 @@
+code C n~30: uniform: start 3.57 -> 4.00 | stacked: start 3.37 -> 3.93 | nested: start 2.90 -> 3.77  (Edgebreaker 3.70)  [5s]
+code C n~60: uniform: start 3.75 -> 4.20 | stacked: start 3.57 -> 4.22 | nested: start 2.95 -> 4.02  (Edgebreaker 3.85)  [11s]
+code C n~120: uniform: start 3.75 -> 4.52 | stacked: start 3.76 -> 4.42 | nested: start 2.98 -> 4.02  (Edgebreaker 3.92)  [39s]

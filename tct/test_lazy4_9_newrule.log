@@ -1,0 +1,7 @@
+lazy4 n=4: 24 rooted runs OK [0s]
+lazy4 n=5: 36 rooted runs OK [0s]
+lazy4 n=6: 96 rooted runs OK [0s]
+lazy4 n=7: 300 rooted runs OK [0s]
+lazy4 n=8: 1008 rooted runs OK [1s]
+lazy4 n=9: 4200 rooted runs OK [2s]
+lazy4 random OK: 153 runs

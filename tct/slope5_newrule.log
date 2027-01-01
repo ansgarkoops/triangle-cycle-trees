@@ -1,0 +1,9 @@
+cone over fan      255-gon (n=256): code C rooted at apex 3.01, worst root 3.95 bits/vertex; Edgebreaker 3.96
+cone over zigzag   255-gon (n=256): code C rooted at apex 3.01, worst root 3.95 bits/vertex; Edgebreaker 3.96
+cone over balanced 255-gon (n=256): code C rooted at apex 3.14, worst root 4.20 bits/vertex; Edgebreaker 3.96
+n=60: adversarial worst 240.7 bits = 4.012 bits/vertex; Edgebreaker 231 = 3.850  [9s]
+n=120: adversarial worst 486.9 bits = 4.057 bits/vertex; Edgebreaker 471 = 3.925  [29s]
+n=240: adversarial worst 989.4 bits = 4.123 bits/vertex; Edgebreaker 951 = 3.962  [75s]
+cone over fan 255-gon: 3.635 bits/vertex (Edgebreaker 3.965)
+cone over balanced 255-gon: 4.046 bits/vertex (Edgebreaker 3.965)
+nested triangles n=240: 4.058
